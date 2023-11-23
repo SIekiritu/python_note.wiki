@@ -871,8 +871,3 @@ SQL: 構造化クエリ言語。データベースの操作に使用され、ほ
 データ操作：DML（Data Manipulation Language）データの追加、変更、削除などを行う。
 データ制御: DCL（Data Control Language）は、ユーザーの追加、削除、パスワードの変更、権限管理などを行います。
 データ クエリ: DQL（Data Query Language） は、要件に基づいてデータをクエリおよび計算します。语言的分类
-
-数据定义：DDL（Data Definition Language）库的创建删除、表的创建删除等create、drop、show
-数据操纵：DML（Data Manipulation Language）新增、修改、删除数据等
-数据控制：DCL（Data Control Language）新增、删除用户、密码修改、权限管理等
-数据查询：DQL（Data Query Language）基于需求查询和计算数据
