@@ -1,18 +1,18 @@
 Welcome to the python_note wiki!
 基础语法
 
-1.注释
+# 1.注释
 
-# 单行注释
+单行注释
 
 '''
 多行注释
 '''
-2.变量有没有类型?
+# 2.变量有没有类型?
 
 没有，字符串变量表示变量存储了字符串而不是表示变量就是字符串。
 
-3.类型转换
+# 3.类型转换
 
 int(x)  # x转整数
 
@@ -20,7 +20,7 @@ float(x)  # x转浮点数
 
 str(x) # x转字符串
 
-4.标识符（python大小写敏感）
+# 4.标识符（python大小写敏感）
 
 是用户在编程的时候所使用的一系列名字，用于给变量、类、方法等命名。
 
@@ -28,10 +28,10 @@ str(x) # x转字符串
 
 False、True、None、and、as、assert、break、class、continue、def、del、elif、else、except、、finally、for、from、global、if、import、in、is、lambda、nonlocal、not、or、pass、raise、return、try、while、with、yield
 
-5.运算符
+# 5.运算符
 
 
-6.字符串
+# 6.字符串
 
 定义
 
@@ -51,7 +51,7 @@ print(str1 +'\n'+ str2)
 
 姓名:张三,年龄:25,工资:300000.00
 姓名:张三,年龄:25,工资:300000.0
-7.表达式
+# 7.表达式
 
 name = "张三"
 age = 25
@@ -65,7 +65,7 @@ print("%s的月工资:%.2f" % (name, aveSalary))
 
 张三的月工资:25000.00
 
-8.数据输入输出
+# 8.数据输入输出
 
 input()，注意获取的是字符串；print()，输出。
 
@@ -82,7 +82,7 @@ name:李四
 age:28
 姓名:李四,年龄:28,工资:300000.0
 李四的月工资:25000.00
-9.条件语句
+# 9.条件语句
 
 if elif ... else
 
@@ -153,16 +153,16 @@ continue关键字：中断本次循环，直接进入下一次循环
 
 break：结束循环
 
-11.函数
+# 11.函数
 
 定义
 def 函数名(传入参数):
     函数体
     return 返回值
 
-# 注意：1. 先定义函数，后调用函数。
-       2. 参数不需要，可以省略；
-          返回值不需要，可以省略。
+注意: 1. 先定义函数，后调用函数。
+      2. 参数不需要，可以省略；
+         返回值不需要，可以省略。
 形参和实参
 
 返回值
@@ -247,7 +247,7 @@ test2(name='宝钗', age=13, residence='怡红院')
 
 函数进阶二（第七章第四节）---匿名函数
 
-数据容器
+# # 数据容器
 
 1.概要
 
@@ -261,7 +261,7 @@ list(列表)、tuple(元组)、 str(字符串)、 set(集合)、 dict(字典)。
 
 它们各有特点，但都满足可容纳多个元素的特性。
 
-2.list(列表)
+# 2.list(列表)
 
 1.定义
 
@@ -285,7 +285,7 @@ print(myList[2])
 2.一些操作
 
 
-3.tuple(元组)
+# 3.tuple(元组)
 
 1.定义：
 
@@ -313,7 +313,7 @@ print(a_tuple)
 元组常用操作
 ﻿
 
-4.string(字符串)
+# 4.string(字符串)
 
 1.作为数据容器，字符串有如下特点:
 
@@ -376,7 +376,7 @@ heima = heima.split("，")[1]  # 得到中间的字符串
 new_heima = heima[::-1]  # 倒叙切片：上向天天你
 new_heima = new_heima.replace("你", "")  # 替换你为空：上向天天
 print(new_heima)  # 输出 上向天天
-6.集合（set）
+# 6.集合（set）
 
 1.集合有如下特点:
 
@@ -410,7 +410,7 @@ print(f"列表{my_list}存入集合后的结果{my_set}")
 字典常用操作
 ﻿
 
-7.字典（dict）
+# 7.字典（dict）
 
 
 常用操作
@@ -433,7 +433,7 @@ for beauty in daGuanYuan:
         daGuanYuan[beauty]['月钱'] += 1000
 
 print(daGuanYuan)
-8.总结
+# 8.总结
 
 
 基于各类数据容器的特点，它们的应用场景如下:
@@ -446,7 +446,7 @@ print(daGuanYuan)
 通用操作
 
 
-python文件操作
+# # python文件操作
 
 1.文件的编码
 
@@ -454,7 +454,7 @@ python文件操作
 
 2.文件操作
 
-文件读取
+# 文件读取
 
 ﻿
 第一阶段-第八章-02-文件的读取操作 P86 - 26:22
@@ -465,13 +465,13 @@ python文件操作
 open(file,mode,encoding)例子：数文件中某字符串个数
 """
 
-# coding=utf-8
+coding=utf-8
 
 f = open("红楼梦.txt", 'r', encoding='UTF-8')
 
-# hongLou = f.read()  # 读取文件全部信息,返回字符串
-# count1 = hongLou.count("怡红院")
-# print(f"方法一：文件《红楼梦.txt》中有{count1}个怡红院")
+hongLou = f.read()  # 读取文件全部信息,返回字符串
+count1 = hongLou.count("怡红院")
+print(f"方法一：文件《红楼梦.txt》中有{count1}个怡红院")
 
 lines = f.readlines()  # 获取文件全部内容，返回list，每行是list的一个元素
 count2 = 0
@@ -513,13 +513,13 @@ f1.close()
 备份文件的例子
 
 fileName = "金陵十二钗.txt"
-# 备份文件名
+备份文件名
 new_fileName = "金陵十二钗.txt.bak"
-# 读取文件
+读取文件
 with open(fileName, 'r', encoding='utf-8') as f:
     jinChai = f.readlines()
 out_file = open(new_fileName, 'w', encoding='utf-8')
-# 写入备份文件
+写入备份文件
 for line in jinChai:
     # 又副册的数据丢弃
     if line.split()[1] == "又副册":
@@ -591,7 +591,7 @@ out_file.close()
 小红 副册
 龄官 副册
 娇杏 副册
-第九章--异常（bug）
+# # 第九章--异常（bug）
 
 1.异常及其捕获方式
 
@@ -648,7 +648,7 @@ try:
 except Exception as e:
     # 如果出现异常，则执行以下语句，而不是停止程序
     print(e)
-2.python模块
+# # 2.python模块
 
 1.什么是模块?
 
@@ -718,7 +718,7 @@ readTxt("../day03/红楼梦.txt")
 例子
 
 
-第10-12章--可视化图
+# # 第10-12章--可视化图
 
 1.json数据格式
 
@@ -732,7 +732,7 @@ readTxt("../day03/红楼梦.txt")
 例子
 
 
-第二阶段第一章--面向对象
+# 第二阶段第一章--面向对象
 
 1.类的定义
 
@@ -771,7 +771,7 @@ Union类型的联合类型注解
 例子数据分析案例
 
 
-第二阶段第二章--SQL
+# 第二阶段第二章--SQL
 
 1.SQL基础
 
