@@ -2,12 +2,12 @@ Welcome to the python_note wiki!
 基本的な文法
 
 # 1. コメント
+```
+# 一行コメント
 
-`# 一行コメント`
 
-
-`'''複数行コメント'''`
-
+'''複数行コメント'''
+```
 # 2.変数には型がありますか?
 
 いいえ、文字列変数は、変数が文字列であることを意味するのではなく、変数に文字列が格納されることを意味します。
@@ -44,25 +44,27 @@ False、True、None、and、as、assert、break、class、continue、def、del�
 
 文字列フォーマット 2 (str2 など、f に注意してください)
 この方法: タイプを無視し、精度を制御しません。精度が要求されない場合に素早く使用するのに適しています。
-
+```
 name = "張三"
 age = 25
 salary = 300000.0
 str1 = "名前:%s,年龄:%d,給与:%.2f" % (name, age, salary)
 str2 = f"名前:{name},年龄:{age},給与:{salary}"
 print(str1 +'\n'+ str2)
+```
 结果
 
 名前:張三,年龄:25,給与:300000.00
 名前:張三,年龄:25,給与:300000.0
 # 7.表达式
-
+```
 name = "張三"
 age = 25
 salary = 300000.0
 aveSalary = salary/12
 print(f"名前:{name},年龄:{age},給与:{salary}")
 print("%s的月工资:%.2f" % (name, aveSalary))
+```
 结果
 
 名前:張三,年龄:25,給与:300000.0
@@ -72,7 +74,7 @@ print("%s的月工资:%.2f" % (name, aveSalary))
 # 8.データの入出力
 
 input()、取得されるのは文字列であることに注意してください; print()、出力。
-
+```
 name = input("name:")
 age = input("age:")  # inputは文字列を取得します
 age = int(age)  # 型変換
@@ -80,6 +82,7 @@ salary = 300000.0
 aveSalary = salary/12
 print(f"名前:{name},年龄:{age},給与:{salary}")
 print("%s的月工资:%.2f" % (name, aveSalary))
+```
 结果
 
 name:李四
@@ -91,6 +94,7 @@ age:28
 if elif ... else
 
 スリーチャンスナンバー推測の例
+```
 import random
 num = random.randint(1, 10)
 
@@ -105,6 +109,7 @@ for i in range(0, 3):
     else:
         print(f"{inputNum}小さい")
 print("残念ながら、チャンスはありません。答えは次のとおりです。：", num)
+```
 # 10.ループ文
 
 whileループ文、forループ文。
@@ -118,7 +123,7 @@ for ループは、コンテンツのバッチ (厳密にはシーケンス タ�
 '''
 出力九九（whileの例）
 '''
-
+```
 i = 1
 while i <= 9:
     j = 1
@@ -128,8 +133,9 @@ while i <= 9:
         j += 1
     print()  # 改行を出力する
     i += 1
+```
 结果
-
+```
 1*1=1
 1*2=2 2*2=4
 1*3=3 2*3=6 3*3=9
@@ -139,16 +145,18 @@ while i <= 9:
 1*7=7 2*7=14 3*7=21 4*7=28 5*7=35 6*7=42 7*7=49
 1*8=8 2*8=16 3*8=24 4*8=32 5*8=40 6*8=48 7*8=56 8*8=64
 1*9=9 2*9=18 3*9=27 4*9=36 5*9=45 6*9=54 7*9=63 8*9=72 9*9=81
+```
 for の例: 数字の中に a はいくつありますか?
 
 注：for a in name の変数はループ内の一時変数であり、スコープはループ内にあります。アクセスする必要がある場合は、この変数をループの外で定義してください。
-
+```
 name = "zhangsan is a boy"
 count = 0
 for a in name:
     if a == 'a': 
         count += 1
-print(f"有{count}个a")
+print(f"a は{count}つあります")
+```
 結果: a は 3 つあります
 
 continue と break
@@ -180,6 +188,7 @@ Noneは'NoneType'型のリテラルで、空、意味がないことを表すた
 関数はどのように None を返すのですか: return ステートメントを使用せずに None を返します。積極的に None を返します。
 使用シナリオ: 関数の戻り値、判定が False に相当する場合、変数の定義
 関数のドキュメント (関数を説明する複数行のコメント)
+```
 def count_a(name):
     """
     :param name:テストする文字列
@@ -195,6 +204,7 @@ def count_a(name):
 str = "ZhangSan is a boy"
 num = count_a(str)
 print(f"{num}のaがあります")
+```
 関数スコープ内の変数
 ![image](https://github.com/SIekiritu/python_note/assets/99315967/efdba7ad-1036-42fa-b959-67e0ba4322c4)
 
@@ -216,7 +226,7 @@ list (リスト)、tuple (タプル)、str (文字列)、set (コレクション
 # 2.list (リスト)
 
 1.意味
-
+```
 myList = ["贾宝玉", "林黛玉", "薛宝钗", 1, 2, 3]
 print(myList)
 myList[-1] = "王熙凤"
@@ -225,6 +235,7 @@ print(myList[2])
 ループ
 for name in myList:
     print("姓名：", name)
+```
 結果
 
 ['贾宝玉', '林黛玉', '薛宝钗', 1, 2, 3]
@@ -282,14 +293,15 @@ print(a_tuple)
 
 
 例:strip() と split() のデモンストレーション
-
+```
 a = "  \n渡辺\n河合  \n"
 b = a.strip()  # 文字列の先頭と末尾にあるスペースと改行を削除して、文字列を返します。
  b:'渡辺\n河合'
 c = a.split()  # 文字列を分割してリストを返すには、スペースと \n を区切り文字として使用します。
  c:['渡辺', '河合']
+```
 例: 分割文字列
-
+```
 my_str = "itheima itcast boxuegu"
 numIT = my_str.count("it")  # 文字列内の「it」の数を数えます
 new_my_str = my_str.replace(" ", "|")  # | に置き換えます。
@@ -299,12 +311,12 @@ print(f"文字列 {my_str} には {numIT} 個の文字があります")
 print(f"文字列 {my_str} 内の | をスペースに置き換えた後の新しい文字列: {new_my_str}")
 print(f"新しい文字列 {new_my_str} 内の | で分割されたリストは: {str_list}")
 
-"""
+```
 結果：
 文字列 itheima itcast boxuegu に it 文字が 2 つあります
 文字列 itheima itcast boxuegu 内の | を置き換えた後の新しい文字列: itheima|itcast|boxuegu
 新しい文字列 itheima|itcast|boxuegu 内で | で分割されたリストは次のようになります: ['itheima', 'itcast', 'boxuegu']
-"""
+
 # 5.シーケンス
 
 1.シーケンスとは何ですか?
@@ -312,10 +324,11 @@ print(f"新しい文字列 {new_my_str} 内の | で分割されたリストは:
 添え字インデックスをサポートする、連続的で順序付けられたコンテンツを含むデータ コンテナーのタイプ (リスト、タプル、文字列) 
 
 2.シーケンスをスライスする方法
-
+```
 heima = "你好好学习，你天天向上，加油！"
 new_heima = heima[12:2:-1] # '加，上向天天你，习学'
 シーケンス[開始:終了:ステップ]
+```
 
 開始は省略可能ですが、省略した場合は先頭から開始します。
 終了は省略可能で、省略した場合は最後で終了となります。
@@ -323,7 +336,7 @@ new_heima = heima[12:2:-1] # '加，上向天天你，习学'
 """
 シーケンスをスライスして”上向天天“を取得します
 """
-
+```
 heima = "你好好学习，你天天向上，加油！"
 你天天向上を取得します
 heima = heima.split("，")[1]  # 真ん中の文字列を取得します
@@ -331,6 +344,7 @@ heima = heima.split("，")[1]  # 真ん中の文字列を取得します
 new_heima = heima[::-1]  # 逆スライス：上向天天你
 new_heima = new_heima.replace("你", "")  # 你をからに置換：上向天天
 print(new_heima)  # 出力： 上向天天
+```
 # 6.集合（set）
 
 1.集合には次の特徴があります。
@@ -346,14 +360,14 @@ for ループをサポートしますが、while はサポートしません
 """
 集合練習： 情報の重複排除
 """
-
+```
 my_list = ["贾宝玉", "林黛玉", "王熙凤", "贾宝玉", "林黛玉", "王熙凤", "XiFeng", "DaiYu", "XiFeng", "DaiYu"]
 my_set = set()
 # my_set = {}  # 定義されているのは集合ではなく辞書です
 for beauty in my_list:
     my_set.add(beauty)
 print(f"リスト{my_list}をセット{my_set}に格納した結果")
-
+```
 """
 结果
 リスト['贾宝玉', '林黛玉', '王熙凤', '贾宝玉', '林黛玉', '王熙凤', 'XiFeng', 'DaiYu', 'XiFeng', 'DaiYu']集合に保存後 {'王熙凤', 'DaiYu', '贾宝玉', 'XiFeng', '林黛玉'}
@@ -380,6 +394,7 @@ print(f"リスト{my_list}をセット{my_set}に格納した結果")
 """
 辞書の例: 昇給、昇進
 """
+```
 company = {'新一': {'住居': '東京豊島', '月収': 8000, 'レベル': 5},
               '新二': {'住居': '大阪', '月収': 6000, 'レベル': 5},
               '新三': {'埼玉県': '恒武源', '月収': 5000, 'レベル': 4},
@@ -392,6 +407,7 @@ for person in company:
         company[person]['月収'] += 1000
 
 print(company)
+```
 # 8.まとめ
 
 ![image](https://github.com/SIekiritu/python_note/assets/99315967/a73f5cd4-51fa-47ef-ba59-0eea1654735f)
@@ -428,7 +444,7 @@ print(company)
 """
 open(file,mode,encoding)例：ファイル内の文字列の数を数える
 """
-
+```
 coding=utf-8
 
 f = open("红楼梦.txt", 'r', encoding='UTF-8')
@@ -449,6 +465,7 @@ for line in lines:
 print(f"方法 2: ファイル "紅楼夢.txt" には {count2} 個の丫鬟 があります)
 
 f.close()
+```
 ファイルの書き込みと追加
 1. ファイルを書き込むには、open 関数の「w」モードを使用します。
 
@@ -464,35 +481,39 @@ flash()、ハードディスクの内容を更新します
 w/a モードでは、ファイルが存在しない場合は新しいファイルが作成されます。
 w モードでは、ファイルが存在する場合、元のコンテンツはクリアされます。a モードでは、元のコンテンツの後に追加のコンテンツが書き込まれます。
 close()メソッドとflush()メソッドの機能
+```
 f1 = open("红楼梦1.txt", "w", encoding="UTF-8")  # utf8 文字化け対策コード
 f1.write("石头记")
 f1.close()
-
+```
+```
 f1 = open("红楼梦1.txt", "a", encoding="UTF-8")
 f1.write("\n木石前盟")
 f1.close()
+```
 ファイル：红楼梦1.txt
 
 石头记
 木石前盟
 バックアップファイルの例
-
+```
 fileName = "金陵十二钗.txt"
-バックアップファイル名
+#バックアップファイル名
 new_fileName = "金陵十二钗.txt.bak"
 
-ファイルを読み取る
+#ファイルを読み取る
 with open(fileName, 'r', encoding='utf-8') as f:
     jinChai = f.readlines()
 out_file = open(new_fileName, 'w', encoding='utf-8')
-バックアップファイルの書き込み
+#バックアップファイルの書き込み
 for line in jinChai:
-     又副册のデータ削除
+     #又副册のデータ削除
     if line.split()[1] == "又副册":
         break
     out_file.write(line)
 
 out_file.close()
+```
 ファイル：金陵十二钗.txt
 
 林黛玉 正册
@@ -572,23 +593,26 @@ out_file.close()
 file_name = "红楼梦1.txt"
 存在しないファイルを開く
 1. 異常が発生した場合は、Except でステートメントを実行し、すべての異常をキャッチします
+```
 try:
     f = open(file_name, 'r', encoding='utf-8')
 except Exception as e:
     # 異常が発生した場合、プログラムは停止せずに次のステートメントが実行されます。
     print(e)
     f = open(file_name, 'w', encoding='utf-8')
-
+```
 # 2. 指定された異常をキャッチする
+```
 try:
     1/0
 except ZeroDivisionError as e:
     print("除数を0にすることはできません")
     print(e)
-
+```
 
 # 3. 複数の異常をキャッチする
  else とfinally はオプションです
+```
 try:
     print(1/1)
 except (ZeroDivisionError, NameError) as e:
@@ -599,24 +623,28 @@ else:
 finally:
     print("異常の有無にかかわらず、finally の内容が実行されます。")
     f.close()
+```
 異常キャッチ 2、---異常の推移性
 
 """
 異常キャッチ 2、---異常の推移性
 """
-
+```
 def readTxt(file_name):
     f = open(file_name, 'r', encoding='utf-8')
     for name in f:
         print(name)
 
 file_name = "红楼梦1.txt"
+```
 存在しないファイルを開く
+```
 try:
     readTxt(file_name)
 except Exception as e:
     # 異常が発生した場合、プログラムは停止せずに次のステートメントが実行されます。
     print(e)
+```
 # # 2.pythonモジュール
 
 # 1.モジュールとは何ですか?
@@ -643,12 +671,12 @@ __all__はimport * 時にどの関数をインポートできるかを制御で�
 """
 カスタムモジュール day4_bug.py
 """
-
+```
 def readTxt(file_name):
     f = open(file_name, 'r', encoding='utf-8')
     for name in f:
         print(name, end='')
-
+```
 mainはなく、呼び出し時に実行されます
 file_name = "红楼梦.txt"
 readTxt(file_name)
