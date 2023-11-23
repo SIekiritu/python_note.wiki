@@ -4,6 +4,7 @@ Welcome to the python_note wiki!
 # 1.注释
 
 单行注释
+" # "
 
 '''
 多行注释
