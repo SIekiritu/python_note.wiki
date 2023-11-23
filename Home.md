@@ -86,7 +86,7 @@ age:28
 
 if elif ... else
 
-# 三次机会猜数字例子
+三次机会猜数字例子
 import random
 num = random.randint(1, 10)
 
@@ -101,7 +101,7 @@ for i in range(0, 3):
     else:
         print(f"{inputNum}小了")
 print("很遗憾，没有机会了，答案是：", num)
-10.循环语句
+# 10.循环语句
 
 while循环语句，for循环语句。
 
@@ -217,13 +217,13 @@ print(f"有{num}个a")
 """
 def getBeauty(name, residence, age=14):
     print(f"{name}住在大观园的{residence}，今年{age}岁，亭亭玉立。")
-# 1. 按照位置一一传参
+1. 按照位置一一传参
 getBeauty('黛玉', '潇湘馆', 12)
-# 2. 关键字参数
+2. 关键字参数
 getBeauty(name='宝钗', age=13, residence='怡红院')
-# 3. 缺省参数（函数定义时，参数有默认值，只能在最后）
+3. 缺省参数（函数定义时，参数有默认值，只能在最后）
 getBeauty('探春', '秋爽斋')
-# 4. 不定长参数
+4. 不定长参数
 
 def test1(*args):
     print(args)
@@ -249,7 +249,7 @@ test2(name='宝钗', age=13, residence='怡红院')
 
 # # 数据容器
 
-1.概要
+# 1.概要
 
 1.什么是数据容器?
 
@@ -270,9 +270,9 @@ print(myList)
 myList[-1] = "王熙凤"
 print(myList[-1])
 print(myList[2])
-# 遍历
-# for name in myList:
-#    print("姓名：", name)
+遍历
+for name in myList:
+    print("姓名：", name)
 结果
 
 ['贾宝玉', '林黛玉', '薛宝钗', 1, 2, 3]
@@ -330,9 +330,9 @@ print(a_tuple)
 
 a = "  \n张三\n李四  \n"
 b = a.strip()  # 删除字符串头尾的空格和换行,返回字符串，
-# b:'张三\n李四', a还是a
+ b:'张三\n李四', a还是a
 c = a.split()  # 以空格和\n为分隔符，分割字符串,返回list
-# c:['张三', '李四']
+ c:['张三', '李四']
 例子：分割字符串
 
 my_str = "itheima itcast boxuegu"
@@ -350,7 +350,7 @@ print(f"新字符串{new_my_str}中按照|分割后的列表是：{str_list}")
 字符串itheima itcast boxuegu中空格替换|后的新字符串：itheima|itcast|boxuegu
 新字符串itheima|itcast|boxuegu中按照|分割后的列表是：['itheima', 'itcast', 'boxuegu']
 """
-5.序列
+# 5.序列
 
 1.什么是序列?
 
@@ -370,9 +370,9 @@ new_heima = heima[12:2:-1] # '加，上向天天你，习学'
 """
 
 heima = "你好好学习，你天天向上，加油！"
-# 分割出 你天天向上
+ 分割出 你天天向上
 heima = heima.split("，")[1]  # 得到中间的字符串
-# 倒序字符串
+ 倒序字符串
 new_heima = heima[::-1]  # 倒叙切片：上向天天你
 new_heima = new_heima.replace("你", "")  # 替换你为空：上向天天
 print(new_heima)  # 输出 上向天天
@@ -427,7 +427,7 @@ daGuanYuan = {'贾宝玉': {'住处': '怡红院', '月钱': 8000, '级别': 5},
               '袭人': {'住处': '怡红院', '月钱': 900, '级别': 2},
               '晴雯': {'住处': '怡红院', '月钱': 900, '级别': 2}}
 for beauty in daGuanYuan:
-    # 找出大丫头们，给她们涨工资，升级
+     找出大丫头们，给她们涨工资，升级
     if daGuanYuan[beauty]['级别'] == 2:
         daGuanYuan[beauty]['级别'] += 1
         daGuanYuan[beauty]['月钱'] += 1000
@@ -448,13 +448,13 @@ print(daGuanYuan)
 
 # # python文件操作
 
-1.文件的编码
+# 1.文件的编码
 
 是一种规则集合，记录了内容与二进制间互换的逻辑，常用的时UTF-8.
 
-2.文件操作
+# 2.文件操作
 
-# 文件读取
+ 文件读取
 
 ﻿
 第一阶段-第八章-02-文件的读取操作 P86 - 26:22
@@ -476,7 +476,7 @@ print(f"方法一：文件《红楼梦.txt》中有{count1}个怡红院")
 lines = f.readlines()  # 获取文件全部内容，返回list，每行是list的一个元素
 count2 = 0
 for line in lines:
-    # print(line.strip())  # strip删除字符串中头尾的空格和换行
+    print(line.strip())  # strip删除字符串中头尾的空格和换行
     names = line.split()  # 以空格和\n为分隔符，分割字符串,返回list
     for name in names:
         if name == "怡红院":
@@ -521,7 +521,7 @@ with open(fileName, 'r', encoding='utf-8') as f:
 out_file = open(new_fileName, 'w', encoding='utf-8')
 写入备份文件
 for line in jinChai:
-    # 又副册的数据丢弃
+     又副册的数据丢弃
     if line.split()[1] == "又副册":
         break
     out_file.write(line)
@@ -593,7 +593,7 @@ out_file.close()
 娇杏 副册
 # # 第九章--异常（bug）
 
-1.异常及其捕获方式
+# 1.异常及其捕获方式
 
 
 """
@@ -601,8 +601,8 @@ out_file.close()
 """
 
 file_name = "红楼梦1.txt"
-# 打开一个不存在的文件
-# 1. 出现异常，执行except中的语句,捕获所有异常
+打开一个不存在的文件
+1. 出现异常，执行except中的语句,捕获所有异常
 try:
     f = open(file_name, 'r', encoding='utf-8')
 except Exception as e:
@@ -619,7 +619,7 @@ except ZeroDivisionError as e:
 
 
 # 3. 捕获指定多个异常
-# else和finally可选
+ else和finally可选
 try:
     print(1/1)
 except (ZeroDivisionError, NameError) as e:
@@ -642,7 +642,7 @@ def readTxt(file_name):
         print(name)
 
 file_name = "红楼梦1.txt"
-# 打开一个不存在的文件
+ 打开一个不存在的文件
 try:
     readTxt(file_name)
 except Exception as e:
@@ -650,21 +650,21 @@ except Exception as e:
     print(e)
 # # 2.python模块
 
-1.什么是模块?
+# 1.什么是模块?
 
 模块就是一个Python代码文件，内含类、函数、变量等，我们可以导入进行使用。
 
-2.如何导入模块
+# 2.如何导入模块
 
 [from 模块名] import [模块|类|变量| 函数|*] [as 别名]
 
-3.注意事项:
+# 3.注意事项:
 
 from可以省略，直接import即可
 as别名可以省略
 通过”.”来确定层级关系
 模块的导入一般写在代码文件的开头位置
-4.自定义模块
+# 4.自定义模块
 
 
 __all__变量可以控制import * 时哪些功能可以被导入
@@ -680,13 +680,13 @@ def readTxt(file_name):
     for name in f:
         print(name, end='')
 
-# 没有main，在调用时执行了
+没有main，在调用时执行了
 file_name = "红楼梦.txt"
 readTxt(file_name)
 
 
-# __main__保证在该模块被引用的时候，不执行main中的部分。
-# pycharm快捷键：输入 main 可直接跳出 if __name__ == '__main__':
+__main__保证在该模块被引用的时候，不执行main中的部分。
+pycharm快捷键：输入 main 可直接跳出 if __name__ == '__main__':
 if __name__ == '__main__':
     file_name = "红楼梦1.txt"
     readTxt(file_name)
@@ -720,10 +720,10 @@ readTxt("../day03/红楼梦.txt")
 
 # # 第10-12章--可视化图
 
-1.json数据格式
+# 1.json数据格式
 
 
-2.PyEcharts包
+# 2.PyEcharts包
 
 
 在线文档：https://pyecharts.org/#/zh-cn/intro
@@ -732,29 +732,29 @@ readTxt("../day03/红楼梦.txt")
 例子
 
 
-# 第二阶段第一章--面向对象
+##  第二阶段第一章--面向对象
 
-1.类的定义
+# 1.类的定义
 
 
-2.面向对象编程
+# 2.面向对象编程
 
 面向对象编程就是，使用对象进行编程。
 
 即，设计类，基于类创建对象，并使用对象来完成具体的工作。
 
-3.一些内置方法
+# 3.一些内置方法
 
 
-4.私有成员、封装
+# 4.私有成员、封装
 
 
-5.继承--单继承、多继承
+# 5.继承--单继承、多继承
 
 
 复写父类成员方法、属性
 
-6.类型注解
+# 6.类型注解
 
 在代码中写数据的类型
 
@@ -765,15 +765,15 @@ readTxt("../day03/红楼梦.txt")
 Union类型的联合类型注解
 
 
-7.多态
+# 7.多态
 
 
 例子数据分析案例
 
 
-# 第二阶段第二章--SQL
+##  第二阶段第二章--SQL
 
-1.SQL基础
+# 1.SQL基础
 
 1. SQL语言是什么？有什么作用？
 
