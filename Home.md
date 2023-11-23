@@ -3,12 +3,11 @@ Welcome to the python_note wiki!
 
 # 1.注释
 
-单行注释
-" # "
+`#单行注释`
 
-'''
-多行注释
-'''
+`'''`
+`多行注释`
+`'''`
 # 2.变量有没有类型?
 
 没有，字符串变量表示变量存储了字符串而不是表示变量就是字符串。
@@ -30,11 +29,15 @@ str(x) # x转字符串
 False、True、None、and、as、assert、break、class、continue、def、del、elif、else、except、、finally、for、from、global、if、import、in、is、lambda、nonlocal、not、or、pass、raise、return、try、while、with、yield
 
 # 5.运算符
+![image](https://github.com/SIekiritu/python_note/assets/99315967/d0b21b7c-0e1f-46a5-afac-77744a79f629)
+
 
 
 # 6.字符串
 
 定义
+![image](https://github.com/SIekiritu/python_note/assets/99315967/5b8446bb-e4cd-4f37-a357-a62ef752bbe0)
+
 
 字符串格式化1（str1）
 精度控制语法是：m.n的形式控制，如%5d、 %5.2f、%.2f，其中m和.n均可省略
@@ -165,8 +168,12 @@ def 函数名(传入参数):
       2. 参数不需要，可以省略；
          返回值不需要，可以省略。
 形参和实参
+![image](https://github.com/SIekiritu/python_note/assets/99315967/0a18b15b-abf3-4f00-ae44-2e8d725e9de5)
+
 
 返回值
+![image](https://github.com/SIekiritu/python_note/assets/99315967/65b53710-ba96-4185-8a79-bc2eb57881a7)
+
 
 None返回值
 None是类型'NoneType'的字面量，用于表示:空的、无意义的；
@@ -189,6 +196,8 @@ str = "ZhangSan is a boy"
 num = count_a(str)
 print(f"有{num}个a")
 变量在函数的作用域
+![image](https://github.com/SIekiritu/python_note/assets/99315967/efdba7ad-1036-42fa-b959-67e0ba4322c4)
+
 
 函数进阶一（第七章）
 函数有4中常见参数使用方式:(参数还可以是一个函数)
@@ -247,6 +256,8 @@ test2(name='宝钗', age=13, residence='怡红院')
 {'name': '宝钗', 'age': 13, 'residence': '怡红院'}
 
 函数进阶二（第七章第四节）---匿名函数
+![image](https://github.com/SIekiritu/python_note/assets/99315967/f7b843c4-a179-42ac-ad3a-ee3a3da20583)
+
 
 # # 数据容器
 
@@ -281,9 +292,13 @@ for name in myList:
 王熙凤
 
 薛宝钗
+![image](https://github.com/SIekiritu/python_note/assets/99315967/8c8b309f-3449-4f60-8fd2-52d494a69998)
+
 
 
 2.一些操作
+![image](https://github.com/SIekiritu/python_note/assets/99315967/686aca55-7615-40d6-8d03-9081fbc44bbe)
+
 
 
 # 3.tuple(元组)
@@ -308,6 +323,8 @@ print(a_tuple)
 多数特性和list一致,不同点在于不可修改的特性。
 
 3.常用方法
+![image](https://github.com/SIekiritu/python_note/assets/99315967/bdb53fdd-232d-4c79-b099-6c13b859aa59)
+
 
 ﻿
 第一阶段-第六章-07-元组的定义和操作 P68 - 08:51
@@ -412,9 +429,13 @@ print(f"列表{my_list}存入集合后的结果{my_set}")
 ﻿
 
 # 7.字典（dict）
+![image](https://github.com/SIekiritu/python_note/assets/99315967/4383f487-daaa-48d4-aada-c437c3b5142a)
+
 
 
 常用操作
+![image](https://github.com/SIekiritu/python_note/assets/99315967/d362d6ef-0e93-4550-9b6b-0d74b863714f)
+
 
 
 例子
@@ -435,6 +456,8 @@ for beauty in daGuanYuan:
 
 print(daGuanYuan)
 # 8.总结
+![image](https://github.com/SIekiritu/python_note/assets/99315967/a73f5cd4-51fa-47ef-ba59-0eea1654735f)
+
 
 
 基于各类数据容器的特点，它们的应用场景如下:
@@ -445,6 +468,8 @@ print(daGuanYuan)
 集合:一批数据，去重存储场景
 字典: 一批数据,可用Key检索Value的存储场景
 通用操作
+![image](https://github.com/SIekiritu/python_note/assets/99315967/3351bd79-eb35-4417-b938-b7243abfa251)
+
 
 
 # # python文件操作
@@ -456,6 +481,8 @@ print(daGuanYuan)
 # 2.文件操作
 
  文件读取
+![image](https://github.com/SIekiritu/python_note/assets/99315967/46e996c7-7801-4315-9db1-1c583c1d02b5)
+
 
 ﻿
 第一阶段-第八章-02-文件的读取操作 P86 - 26:22
@@ -595,6 +622,8 @@ out_file.close()
 # # 第九章--异常（bug）
 
 # 1.异常及其捕获方式
+![image](https://github.com/SIekiritu/python_note/assets/99315967/909a9a26-42b0-404d-aa6e-e4c3b6fd395f)
+
 
 
 """
@@ -666,6 +695,8 @@ as别名可以省略
 通过”.”来确定层级关系
 模块的导入一般写在代码文件的开头位置
 # 4.自定义模块
+![image](https://github.com/SIekiritu/python_note/assets/99315967/5601997f-a351-49e6-98c1-3b1befea9fd6)
+
 
 
 __all__变量可以控制import * 时哪些功能可以被导入
@@ -714,29 +745,40 @@ readTxt("../day03/红楼梦.txt")
 袭人 住处 怡红院 月钱 900
 晴雯 住处 怡红院 月钱 900
 3.python包
+![image](https://github.com/SIekiritu/python_note/assets/99315967/0cebcb88-81b1-4212-8124-22c4da914a1d)
+
 
 
 例子
+![image](https://github.com/SIekiritu/python_note/assets/99315967/1a1b7965-df0a-48f6-b4c6-d3e8931b745b)
 
 
 # # 第10-12章--可视化图
 
 # 1.json数据格式
+![image](https://github.com/SIekiritu/python_note/assets/99315967/f062901f-5cb5-4834-8251-728a09dfaa00)
+
 
 
 # 2.PyEcharts包
+![image](https://github.com/SIekiritu/python_note/assets/99315967/087a268f-d903-4cd4-ae64-c0bdba21f1df)
+
 
 
 在线文档：https://pyecharts.org/#/zh-cn/intro
+![image](https://github.com/SIekiritu/python_note/assets/99315967/454b10da-d7c3-421b-b8cd-7c31710b4706)
+
 
 
 例子
+![image](https://github.com/SIekiritu/python_note/assets/99315967/661fdda5-3764-40ef-b158-ee8bd7bae6fe)
 
 
 ##  第二阶段第一章--面向对象
 
 # 1.类的定义
 
+![image](https://github.com/SIekiritu/python_note/assets/99315967/02b64066-4154-4cfe-93c8-b83ac1ab84d2)
 
 # 2.面向对象编程
 
@@ -745,31 +787,40 @@ readTxt("../day03/红楼梦.txt")
 即，设计类，基于类创建对象，并使用对象来完成具体的工作。
 
 # 3.一些内置方法
+![image](https://github.com/SIekiritu/python_note/assets/99315967/c90d5bd3-e364-4891-ab3a-3362be3ebd83)
 
 
 # 4.私有成员、封装
+![image](https://github.com/SIekiritu/python_note/assets/99315967/a252a587-ebea-44be-a4f2-cd004fb2575b)
 
 
 # 5.继承--单继承、多继承
+![image](https://github.com/SIekiritu/python_note/assets/99315967/74893ee6-5fcf-4736-a369-34bb2fdd40ba)
 
 
 复写父类成员方法、属性
+![image](https://github.com/SIekiritu/python_note/assets/99315967/6a7e486a-0d21-4fc0-8252-027d9ad90655)
 
 # 6.类型注解
 
 在代码中写数据的类型
+![image](https://github.com/SIekiritu/python_note/assets/99315967/36666e54-6609-453b-8274-1048cd699b60)
 
 
 方法的注解
+![image](https://github.com/SIekiritu/python_note/assets/99315967/3a29813d-b34a-4199-bc2a-d441753a060c)
 
 
 Union类型的联合类型注解
+![image](https://github.com/SIekiritu/python_note/assets/99315967/ee6eece3-1298-4b98-9a10-04860f13dafc)
 
 
 # 7.多态
+![image](https://github.com/SIekiritu/python_note/assets/99315967/b601f704-4417-4e0e-8688-7f02992579ee)
 
 
 例子数据分析案例
+![image](https://github.com/SIekiritu/python_note/assets/99315967/701cc239-5f3e-483e-baaa-026b085cf2b7)
 
 
 ##  第二阶段第二章--SQL
