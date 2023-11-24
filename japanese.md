@@ -868,6 +868,9 @@ SQL: 構造化クエリ言語。データベースの操作に使用され、ほ
 3. SQL言語の分類
 
 データ定義：DDLData Definition Language）ライブラリの作成と削除、テーブルの作成と削除など create、drop、show
+
 データ操作：DML（Data Manipulation Language）データの追加、変更、削除などを行う。
+
 データ制御: DCL（Data Control Language）は、ユーザーの追加、削除、パスワードの変更、権限管理などを行います。
+
 データ クエリ: DQL（Data Query Language） は、要件に基づいてデータをクエリおよび計算します。语言的分类
